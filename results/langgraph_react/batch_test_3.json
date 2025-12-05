@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Skai TV",
+    "extracted_count": 0,
+    "ground_truth_count": 7,
+    "elapsed_time": 12.345727920532227,
+    "extracted_relations": []
+  },
+  {
+    "title": "Washington Place (West Virginia)",
+    "extracted_count": 0,
+    "ground_truth_count": 17,
+    "elapsed_time": 33.94561314582825,
+    "extracted_relations": []
+  },
+  {
+    "title": "IBM Research – Brazil",
+    "extracted_count": 0,
+    "ground_truth_count": 11,
+    "elapsed_time": 28.955440044403076,
+    "extracted_relations": []
+  }
+]

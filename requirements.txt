@@ -1,0 +1,20 @@
+# Core dependencies
+openai>=1.0.0
+python-dotenv>=1.0.0
+
+# LangChain dependencies (for LangGraph version)
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-openai>=0.0.5
+langchain-ollama>=0.0.1
+
+# Data processing
+dataclasses-json>=0.6.0
+
+# Optional: for search tool (if needed)
+google-search-results>=2.4.2
+
+# Development dependencies
+pytest>=7.4.0
+black>=23.0.0
+flake8>=6.0.0
